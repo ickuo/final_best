@@ -1,0 +1,45 @@
+============================================================
+Task 1 — EEG Classification — LOSO Results
+============================================================
+
+Subjects (folds)      : 18
+Total test samples    : 1620
+
+Mean LOSO accuracy    : 73.4% ± 12.2%
+Pooled accuracy       : 73.4%
+Min / Max fold acc    : 47.8% / 92.2%
+
+Avg training time/fold: 1.72s (total 30.9s over 18 folds)
+Avg inference time    : 0.010 ms / sample
+
+Per-class precision / recall / F1:
+              precision    recall  f1-score   support
+
+   Relax(放鬆)      0.751     0.776     0.763       540
+   Focus(專注)      0.665     0.665     0.665       540
+   Blink(眨眼)      0.787     0.761     0.774       540
+
+    accuracy                          0.734      1620
+   macro avg      0.734     0.734     0.734      1620
+weighted avg      0.734     0.734     0.734      1620
+
+
+Per-subject accuracy:
+  S01: 77.8%
+  S02: 77.8%
+  S03: 60.0%
+  S04: 91.1%
+  S05: 68.9%
+  S06: 67.8%
+  S07: 92.2%
+  S08: 72.2%
+  S09: 67.8%
+  S10: 72.2%
+  S11: 87.8%
+  S12: 50.0%
+  S13: 65.6%
+  S14: 47.8%
+  S15: 84.4%
+  S16: 82.2%
+  S17: 77.8%
+  S18: 77.8%
